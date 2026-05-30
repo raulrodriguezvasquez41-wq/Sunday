@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop Guatemala - Productos</title>
+    <link rel="stylesheet" href="css/productos_319026235900.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Navegacion -->
+    <nav class="navbar_319026235900">
+        <div class="nav-logo_319026235900">
+            <span>🐾</span>
+            <span>PetShop <strong>Guatemala</strong></span>
+        </div>
+        <button class="nav-toggle_319026235900" id="navToggle">&#9776;</button>
+        <ul class="nav-links_319026235900" id="navLinks">
+            <li><a href="index_319026235900.html">Inicio</a></li>
+            <li><a href="productos_319026235900.html" class="active_319026235900">Productos</a></li>
+            <li><a href="acerca_319026235900.html">Acerca de</a></li>
+        </ul>
+    </nav>
+
+    <!-- page HEADER -->
+    <header class="page-header_319026235900">
+        <h1>Catálogo de <em>Productos</em></h1>
+        <p>Encuentra todo lo que tu mascota necesita en un solo lugar</p>
+    </header>
+
+    <!-- FIltros como tu -->
+    <section class="filters_319026235900">
+        <button class="filter-btn_319026235900 active-filter_319026235900" onclick="filterProducts('all', this)">Todos</button>
+        <button class="filter-btn_319026235900" onclick="filterProducts('alimento', this)">🦴 Alimento</button>
+        <button class="filter-btn_319026235900" onclick="filterProducts('juguete', this)">🎾 Juguetes</button>
+        <button class="filter-btn_319026235900" onclick="filterProducts('higiene', this)">🛁 Higiene</button>
+        <button class="filter-btn_319026235900" onclick="filterProducts('medicamento', this)">💊 Medicamentos</button>
+        <button class="filter-btn_319026235900" onclick="filterProducts('accesorio', this)">🎀 Accesorios</button>
+    </section>
+
+    <!-- El tal de catagolos -->
+    <section class="catalog_319026235900">
+        <div class="catalog-grid_319026235900">
+
+            <div class="item-card_319026235900" data-category="alimento">
+                <div class="item-img_319026235900">🦴</div>
+                <div class="item-info_319026235900">
+                    <span class="item-cat_319026235900">Alimento</span>
+                    <h3>Croquetas Pro Perro 5kg</h3>
+                    <p>Alimento balanceado para perros adultos, rico en proteínas y vitaminas.</p>
+                    <div class="item-footer_319026235900">
+                        <span class="item-price_319026235900">Q180.00</span>
+                        <span class="item-stock_319026235900">En stock</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-card_319026235900" data-category="alimento">
+                <div class="item-img_319026235900">🐱</div>
+                <div class="item-info_319026235900">
+                    <span class="item-cat_319026235900">Alimento</span>
+                    <h3>Croquetas Gato Senior 3kg</h3>
+                    <p>Fórmula especial para gatos mayores de 7 años, con omega-3 y taurina.</p>
+                    <div class="item-footer_319026235900">
+                        <span class="item-price_319026235900">Q150.00</span>
+                        <span class="item-stock_319026235900">En stock</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-card_319026235900" data-category="juguete">
+                <div class="item-img_319026235900">🔴</div>
+                <div class="item-info_319026235900">
+                    <span class="item-cat_319026235900">Juguete</span>
+                    <h3>Juguete Kong Rojo</h3>
+                    <p>Juguete de caucho ultra-resistente, se puede rellenar con premios.</p>
+                    <div class="item-footer_319026235900">
+                        <span class="item-price_319026235900">Q85.00</span>
+                        <span class="item-stock_319026235900">En stock</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-card_319026235900" data-category="higiene">
+                <div class="item-img_319026235900">🛁</div>
+                <div class="item-info_319026235900">
+                    <span class="item-cat_319026235900">Higiene</span>
+                    <h3>Shampoo Antipulgas 500ml</h3>
+                    <p>Shampoo con permetrina al 0.1%, eficaz contra pulgas y garrapatas.</p>
+                    <div class="item-footer_319026235900">
+                        <span class="item-price_319026235900">Q60.00</span>
+                        <span class="item-stock_319026235900">En stock</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-card_319026235900" data-category="medicamento">
+                <div class="item-img_319026235900">💊</div>
+                <div class="item-info_319026235900">
+                    <span class="item-cat_319026235900">Medicamento</span>
+                    <h3>Collar Antipulgas Perro</h3>
+                    <p>Collar con acción repelente continua hasta 8 meses de protección.</p>
+                    <div class="item-footer_319026235900">
+                        <span class="item-price_319026235900">Q95.00</span>
+                        <span class="item-stock_319026235900">En stock</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-card_319026235900" data-category="accesorio">
+                <div class="item-img_319026235900">🛏️</div>
+                <div class="item-info_319026235900">
+                    <span class="item-cat_319026235900">Accesorio</span>
+                    <h3>Cama Ortopédica Grande</h3>
+                    <p>Espuma viscoelástica de alta densidad, ideal para perros de razas grandes.</p>
+                    <div class="item-footer_319026235900">
+                        <span class="item-price_319026235900">Q320.00</span>
+                        <span class="item-stock_319026235900">En stock</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-card_319026235900" data-category="higiene">
+                <div class="item-img_319026235900">🪮</div>
+                <div class="item-info_319026235900">
+                    <span class="item-cat_319026235900">Higiene</span>
+                    <h3>Cepillo Slicker Gato</h3>
+                    <p>Cepillo de cerdas finas que elimina pelo muerto sin lastimar la piel.</p>
+                    <div class="item-footer_319026235900">
+                        <span class="item-price_319026235900">Q45.00</span>
+                        <span class="item-stock_319026235900">En stock</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-card_319026235900" data-category="medicamento">
+                <div class="item-img_319026235900">💊</div>
+                <div class="item-info_319026235900">
+                    <span class="item-cat_319026235900">Medicamento</span>
+                    <h3>Vitaminas Caninas 60 tabs</h3>
+                    <p>Suplemento vitamínico completo para perros de todas las edades.</p>
+                    <div class="item-footer_319026235900">
+                        <span class="item-price_319026235900">Q110.00</span>
+                        <span class="item-stock_319026235900">En stock</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-card_319026235900" data-category="accesorio">
+                <div class="item-img_319026235900">🥣</div>
+                <div class="item-info_319026235900">
+                    <span class="item-cat_319026235900">Accesorio</span>
+                    <h3>Comedero Acero Inox.</h3>
+                    <p>Comedero antideslizante de 1.5 litros, fácil de lavar y muy duradero.</p>
+                    <div class="item-footer_319026235900">
+                        <span class="item-price_319026235900">Q55.00</span>
+                        <span class="item-stock_319026235900">En stock</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="item-card_319026235900" data-category="accesorio">
+                <div class="item-img_319026235900">🦮</div>
+                <div class="item-info_319026235900">
+                    <span class="item-cat_319026235900">Accesorio</span>
+                    <h3>Correa Retráctil 5m</h3>
+                    <p>Correa extensible hasta 5 metros con freno de seguridad integrado.</p>
+                    <div class="item-footer_319026235900">
+                        <span class="item-price_319026235900">Q130.00</span>
+                        <span class="item-stock_319026235900">En stock</span>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footers -->
+    <footer class="footer_319026235900">
+        <div class="footer-logo_319026235900">🐾 PetShop Guatemala</div>
+        <div class="footer-socials_319026235900">
+            <a href="https://www.facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+            <a href="https://www.twitter.com" target="_blank"><i class="fab fa-x-twitter"></i></a>
+            <a href="https://www.tiktok.com" target="_blank"><i class="fab fa-tiktok"></i></a>
+            <a href="https://www.youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+        </div>
+        <p class="footer-copy_319026235900">© 2026 PetShop Guatemala. Todos los derechos reservados.</p>
+    </footer>
+
+    <script>
+        document.getElementById('navToggle').addEventListener('click', function() {
+            document.getElementById('navLinks').classList.toggle('open_319026235900');
+        });
+
+        function filterProducts(category, btn) {
+            document.querySelectorAll('.filter-btn_319026235900').forEach(b => b.classList.remove('active-filter_319026235900'));
+            btn.classList.add('active-filter_319026235900');
+            document.querySelectorAll('.item-card_319026235900').forEach(card => {
+                if (category === 'all' || card.dataset.category === category) {
+                    card.style.display = 'flex';
+                } else {
+                    card.style.display = 'none';
+                }
+            });
+        }
+    </script>
+</body>
+</html>

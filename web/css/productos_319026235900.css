@@ -1,0 +1,138 @@
+/*PetShop Guatemala - productos_319026235900 */
+:root {
+    --color-primary_319026235900: #c8520a;
+    --color-secondary_319026235900: #f5a623;
+    --color-dark_319026235900: #1e1a14;
+    --color-light_319026235900: #fdf7ef;
+    --color-mid_319026235900: #6b5c47;
+    --font-display_319026235900: 'Playfair Display', serif;
+    --font-body_319026235900: 'DM Sans', sans-serif;
+    --radius_319026235900: 16px;
+    --shadow_319026235900: 0 4px 24px rgba(0,0,0,0.08);
+}
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+body {
+    font-family: var(--font-body_319026235900);
+    background: var(--color-light_319026235900);
+    color: var(--color-dark_319026235900);
+    line-height: 1.6;
+}
+
+/* Navss */
+.navbar_319026235900 {
+    position: sticky; top: 0; z-index: 100;
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 1rem 6%;
+    background: var(--color-dark_319026235900);
+    box-shadow: 0 2px 12px rgba(0,0,0,0.18);
+}
+.nav-logo_319026235900 { font-family: var(--font-display_319026235900); font-size: 1.4rem; color: #fff; display: flex; align-items: center; gap: 0.4rem; }
+.nav-logo_319026235900 strong { color: var(--color-secondary_319026235900); }
+.nav-links_319026235900 { list-style: none; display: flex; gap: 2rem; }
+.nav-links_319026235900 a { color: #ccc; text-decoration: none; font-weight: 500; font-size: 0.95rem; transition: color 0.2s; }
+.nav-links_319026235900 a:hover, .nav-links_319026235900 a.active_319026235900 { color: var(--color-secondary_319026235900); }
+.nav-toggle_319026235900 { display: none; background: none; border: none; color: #fff; font-size: 1.6rem; cursor: pointer; }
+
+/* PAGe hEADER */
+.page-header_319026235900 {
+    background: linear-gradient(135deg, var(--color-dark_319026235900) 60%, #3a2e20 100%);
+    color: #fff;
+    text-align: center;
+    padding: 5rem 6% 3rem;
+}
+.page-header_319026235900 h1 { font-family: var(--font-display_319026235900); font-size: clamp(2rem, 5vw, 3.5rem); }
+.page-header_319026235900 h1 em { font-style: italic; color: var(--color-secondary_319026235900); }
+.page-header_319026235900 p { color: #c0b8a8; margin-top: 0.6rem; font-size: 1rem; }
+
+/* FILTross */
+.filters_319026235900 {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+    justify-content: center;
+    padding: 2rem 6%;
+    background: #f0e8db;
+}
+.filter-btn_319026235900 {
+    background: #fff;
+    border: 2px solid #e0d4c0;
+    border-radius: 50px;
+    padding: 0.5rem 1.2rem;
+    font-family: var(--font-body_319026235900);
+    font-size: 0.9rem;
+    cursor: pointer;
+    transition: all 0.2s;
+    color: var(--color-dark_319026235900);
+}
+.filter-btn_319026235900:hover { border-color: var(--color-primary_319026235900); color: var(--color-primary_319026235900); }
+.active-filter_319026235900 { background: var(--color-primary_319026235900) !important; color: #fff !important; border-color: var(--color-primary_319026235900) !important; }
+
+/* CATAlogos */
+.catalog_319026235900 { padding: 3rem 6% 5rem; }
+.catalog-grid_319026235900 {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+}
+
+.item-card_319026235900 {
+    background: #fff;
+    border-radius: var(--radius_319026235900);
+    box-shadow: var(--shadow_319026235900);
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.25s, box-shadow 0.25s;
+}
+.item-card_319026235900:hover { transform: translateY(-6px); box-shadow: 0 8px 36px rgba(0,0,0,0.13); }
+
+.item-img_319026235900 {
+    background: linear-gradient(135deg, #f0e8db, #fdf7ef);
+    font-size: 4rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 2rem;
+}
+.item-info_319026235900 { padding: 1.4rem; display: flex; flex-direction: column; flex: 1; }
+.item-cat_319026235900 {
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--color-primary_319026235900);
+    margin-bottom: 0.3rem;
+}
+.item-info_319026235900 h3 { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.4rem; }
+.item-info_319026235900 p { font-size: 0.87rem; color: var(--color-mid_319026235900); flex: 1; }
+.item-footer_319026235900 { display: flex; align-items: center; justify-content: space-between; margin-top: 1rem; }
+.item-price_319026235900 { font-weight: 700; font-size: 1.15rem; color: var(--color-primary_319026235900); }
+.item-stock_319026235900 { font-size: 0.78rem; color: #4caf50; font-weight: 600; }
+
+/* c footers */
+.footer_319026235900 { background: var(--color-dark_319026235900); color: #aaa; text-align: center; padding: 2.5rem 6%; }
+.footer-logo_319026235900 { font-family: var(--font-display_319026235900); font-size: 1.3rem; color: #fff; margin-bottom: 1rem; }
+.footer-socials_319026235900 { display: flex; justify-content: center; gap: 1.2rem; margin-bottom: 1rem; }
+.footer-socials_319026235900 a { color: #aaa; font-size: 1.2rem; text-decoration: none; transition: color 0.2s; }
+.footer-socials_319026235900 a:hover { color: var(--color-secondary_319026235900); }
+.footer-copy_319026235900 { font-size: 0.82rem; color: #666; }
+
+/* RESPONdave */
+@media (max-width: 768px) {
+    .nav-links_319026235900 {
+        display: none; flex-direction: column;
+        position: absolute; top: 64px; left: 0; width: 100%;
+        background: var(--color-dark_319026235900);
+        padding: 1rem 6%; gap: 1rem;
+    }
+    .nav-links_319026235900.open_319026235900 { display: flex; }
+    .nav-toggle_319026235900 { display: block; }
+    .navbar_319026235900 { position: relative; }
+    .catalog-grid_319026235900 { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 480px) {
+    .filters_319026235900 { gap: 0.5rem; }
+    .filter-btn_319026235900 { font-size: 0.8rem; padding: 0.4rem 0.9rem; }
+}
